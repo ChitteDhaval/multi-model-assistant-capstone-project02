@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.mp3
+*.wav
+.DS_Store
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+.gradio/
+chroma_db/
