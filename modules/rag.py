@@ -87,7 +87,7 @@ Provide a clear, well-structured answer:"""
         # Step 3: Call Groq LLM
         chat_completion = groq_client.chat.completions.create(
             messages=[{"role": "user", "content": prompt}],
-            model="llama-3.3-70b-versatile",
+            model="qwen/qwen3.8-27b",
             temperature=0.7,
             max_tokens=1024,
         )

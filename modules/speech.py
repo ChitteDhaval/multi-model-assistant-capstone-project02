@@ -51,7 +51,7 @@ def get_llm_response(text):
                 },
                 {"role": "user", "content": text},
             ],
-            model="llama-3.3-70b-versatile",
+            model="qwen/qwen3.8-27b",
             temperature=0.7,
             max_tokens=1024,
         )
